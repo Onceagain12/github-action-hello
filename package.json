@@ -17,6 +17,6 @@
   },
   "homepage": "https://github.com/lgmorand/github-action-hello#readme",
   "dependencies": {
-    "@actions/core": "^1.10.0"
+    "@actions/core": "^1.11.1"
   }
 }
